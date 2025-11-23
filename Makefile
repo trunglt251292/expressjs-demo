@@ -82,7 +82,12 @@ type-check:
 ## test: Chạy tests
 test:
 	@echo "🧪 Running tests..."
-	$(BUN) test
+	$(BUN) test src/tests
+
+## test-watch: Chạy tests với watch mode
+test-watch:
+	@echo "🧪 Running tests in watch mode..."
+	$(BUN) test --watch src/tests
 
 ## setup: Setup project (install + copy .env.example)
 setup: install
